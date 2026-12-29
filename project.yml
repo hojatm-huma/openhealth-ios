@@ -1,0 +1,60 @@
+name: OpenHealth
+options:
+  bundleIdPrefix: app.openhealth
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+targets:
+  OpenHealth:
+    type: application
+    platform: iOS
+    sources: [OpenHealth]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.openhealth.OpenHealth
+        INFOPLIST_KEY_CFBundleDisplayName: Open Health
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIUserInterfaceStyle: Light
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSHealthShareUsageDescription: Open Health reads the Health data your widgets need to draw their charts. It never leaves your iPhone.
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_STRICT_CONCURRENCY: complete
+  OpenHealthTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [OpenHealthTests]
+    dependencies:
+      - target: OpenHealth
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.openhealth.OpenHealthTests
+  OpenHealthUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [OpenHealthUITests]
+    dependencies:
+      - target: OpenHealth
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: app.openhealth.OpenHealthUITests
+        TEST_TARGET_NAME: OpenHealth
+schemes:
+  OpenHealth:
+    build:
+      targets:
+        OpenHealth: all
+        OpenHealthTests: [test]
+        OpenHealthUITests: [test]
+    test:
+      targets: [OpenHealthTests, OpenHealthUITests]
