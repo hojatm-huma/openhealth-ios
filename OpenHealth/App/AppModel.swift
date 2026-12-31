@@ -67,6 +67,17 @@ final class AppModel {
         )
     }
 
+    /// The app with real Sign in with Apple. Making widgets and Health are still mocks,
+    /// so the date stays fixed to match their sample data.
+    static func live() -> AppModel {
+        AppModel(
+            today: MockData.today,
+            signInService: AppleSignInService(),
+            widgetMaker: MockWidgetMaker(),
+            healthReader: MockHealthStore()
+        )
+    }
+
     // MARK: Sheets
 
     /// "Add Widget" on screen 1 or "Add" in edit mode.
@@ -126,6 +137,12 @@ final class AppModel {
 
     // MARK: Account
 
+    /// At launch: picks up the account kept from last time.
+    func restoreSession() async {
+        guard account == nil, let account = await signInService.restoreSession() else { return }
+        self.account = account
+    }
+
     func signIn() async {
         guard let account = try? await signInService.signIn() else { return }
         self.account = account
@@ -137,7 +154,8 @@ final class AppModel {
     }
 
     func deleteAccount() async {
-        try? await signInService.deleteAccount()
+        // If the server couldn't delete the account, stay signed in rather than pretend it's gone.
+        guard (try? await signInService.deleteAccount()) != nil else { return }
         endSession()
     }
 

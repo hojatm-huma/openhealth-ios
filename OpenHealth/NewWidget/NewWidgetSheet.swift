@@ -82,7 +82,7 @@ struct ConsentView: View {
                     .foregroundStyle(Theme.Colors.secondaryText)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 64)
-                MockSignInWithAppleButton(isBusy: isBusy, action: onSignIn)
+                AppleSignInButton(isBusy: isBusy, action: onSignIn)
             }
             .padding(.horizontal, 24)
             .padding(.bottom, 8)

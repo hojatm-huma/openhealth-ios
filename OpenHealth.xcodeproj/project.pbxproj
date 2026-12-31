@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		00710E753DF01FD8336D8FD4 /* DescribeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A792646969C6CC6FF6DE51 /* DescribeView.swift */; };
+		0699938EFD1D07DFDCD638CF /* AppleSignInServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E6CACD02A180FA66623F0A2 /* AppleSignInServiceTests.swift */; };
 		086C40D849536B165ED9C4DD /* StepIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A91622E4F4897C9540472F9 /* StepIcons.swift */; };
 		142BF273A7A0F9E78D4928C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0AC379D77726D9742004DBE /* Assets.xcassets */; };
 		160DF50ED9FADAC43FF1A31C /* WidgetCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B912338BD0A1B824A0BF785D /* WidgetCardView.swift */; };
@@ -23,7 +24,10 @@
 		7A579B3B23FDE3A09B61F299 /* OpenHealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */; };
 		8AFD44B09F8DE285A3D2B40C /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281718636960AC5E16A4E6A1 /* SummaryView.swift */; };
 		94BD443E9852D2F31716DB85 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022B60B2CB94F8D8ED6D6427 /* Theme.swift */; };
+		9F2A45BFBA3ACB518DDEB981 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0423D721C01886C481ECA44D /* SessionStore.swift */; };
 		A59081F7109B8A6B856A41C6 /* PreviewSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E2BD893E461079035C17376 /* PreviewSupport.swift */; };
+		C0D0EB1645E45F8677499105 /* AppleSignInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BFB08A7798B7F4CEF3E918 /* AppleSignInService.swift */; };
+		CFC3FFA23404E6A39FAC64DA /* ServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F21BD700D0FDE768B7F3AB /* ServerClient.swift */; };
 		D30276AE1682738C66A820FC /* FlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C1A7CF5A995F8A203816ED /* FlowUITests.swift */; };
 		E02492FCB17642A368EA1D61 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51340ED32D5B61DA417F44C6 /* Services.swift */; };
 		ED94B00C67356D08A5F62644 /* OpenHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6CF215ACAF0AE033B56CFB5 /* OpenHealthApp.swift */; };
@@ -50,13 +54,17 @@
 
 /* Begin PBXFileReference section */
 		022B60B2CB94F8D8ED6D6427 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		0423D721C01886C481ECA44D /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
 		21E539AC1940C1C7B1E77417 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		281718636960AC5E16A4E6A1 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		37F21BD700D0FDE768B7F3AB /* ServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerClient.swift; sourceTree = "<group>"; };
 		41A792646969C6CC6FF6DE51 /* DescribeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DescribeView.swift; sourceTree = "<group>"; };
 		4CD56A5F8B5D13EE1D1FDA3C /* OpenHealthTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenHealthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		51340ED32D5B61DA417F44C6 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		5C7947D5C7A1B178DBAF53D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		5E2BD893E461079035C17376 /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
 		60E876D986495647E8633EA0 /* Charts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Charts.swift; sourceTree = "<group>"; };
+		6E6CACD02A180FA66623F0A2 /* AppleSignInServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInServiceTests.swift; sourceTree = "<group>"; };
 		7990D5224C09A5025BE86497 /* DebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenu.swift; sourceTree = "<group>"; };
 		7A91622E4F4897C9540472F9 /* StepIcons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepIcons.swift; sourceTree = "<group>"; };
 		7F1F22AB03E05474A510E6CD /* PermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionView.swift; sourceTree = "<group>"; };
@@ -64,6 +72,7 @@
 		887D1651D6F32D2DC291F71D /* OpenHealth.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OpenHealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C16A8A06B992C9F7AAE4E34 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		8E4E721D66B06952656ED425 /* NewWidgetFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWidgetFlow.swift; sourceTree = "<group>"; };
+		9AFE36CB629ED4167E652713 /* OpenHealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenHealth.entitlements; sourceTree = "<group>"; };
 		B0AC379D77726D9742004DBE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B0C1A7CF5A995F8A203816ED /* FlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowUITests.swift; sourceTree = "<group>"; };
 		B912338BD0A1B824A0BF785D /* WidgetCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetCardView.swift; sourceTree = "<group>"; };
@@ -71,6 +80,7 @@
 		C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenHealthTests.swift; sourceTree = "<group>"; };
 		D6CF215ACAF0AE033B56CFB5 /* OpenHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenHealthApp.swift; sourceTree = "<group>"; };
 		E5649F8DC855FC850ECCE4CF /* OpenHealthUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenHealthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7BFB08A7798B7F4CEF3E918 /* AppleSignInService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInService.swift; sourceTree = "<group>"; };
 		EE13A36661D4E2E63CEDDB4D /* NewWidgetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWidgetSheet.swift; sourceTree = "<group>"; };
 		EFFD8BB3FFDBFC39E1FEDE5E /* Mocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mocks.swift; sourceTree = "<group>"; };
 		FE26C7FB0B3EA9327928209B /* MockHealthPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHealthPrompt.swift; sourceTree = "<group>"; };
@@ -105,6 +115,7 @@
 		38D6DC70015B32E4635C4658 /* OpenHealthTests */ = {
 			isa = PBXGroup;
 			children = (
+				6E6CACD02A180FA66623F0A2 /* AppleSignInServiceTests.swift */,
 				C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */,
 			);
 			path = OpenHealthTests;
@@ -178,6 +189,8 @@
 		CD8D7D602D8AB25366EC8AFE /* OpenHealth */ = {
 			isa = PBXGroup;
 			children = (
+				5C7947D5C7A1B178DBAF53D4 /* Info.plist */,
+				9AFE36CB629ED4167E652713 /* OpenHealth.entitlements */,
 				2611E37FE2A7E6E9552CBA04 /* Account */,
 				7AC24BF122DD02E8AADB6748 /* App */,
 				19419A567024EEC46D8E6FAD /* Cards */,
@@ -223,7 +236,10 @@
 		F5F3A8BE092C31346149F8FA /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				E7BFB08A7798B7F4CEF3E918 /* AppleSignInService.swift */,
+				37F21BD700D0FDE768B7F3AB /* ServerClient.swift */,
 				51340ED32D5B61DA417F44C6 /* Services.swift */,
+				0423D721C01886C481ECA44D /* SessionStore.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -303,14 +319,17 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					B869ADC8D6D2E3BD7CBDC791 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = WJR6Y35F3F;
+						ProvisioningStyle = Automatic;
 						TestTargetID = C5EA0391546A86A45CCF2274;
 					};
 					C5EA0391546A86A45CCF2274 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = WJR6Y35F3F;
+						ProvisioningStyle = Automatic;
 					};
 					DD86E323E8BC2F6F874E3163 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = WJR6Y35F3F;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
@@ -353,6 +372,7 @@
 			files = (
 				3B448C3A12474E220FD3FF4A /* AccountSheet.swift in Sources */,
 				F908362F82269E78372DC105 /* AppModel.swift in Sources */,
+				C0D0EB1645E45F8677499105 /* AppleSignInService.swift in Sources */,
 				52EC00C4614AF0C811CC9558 /* Charts.swift in Sources */,
 				331DA9BA6F644028D9A66F4C /* Components.swift in Sources */,
 				2223F3AA46CAC087FE9AE4B0 /* DebugMenu.swift in Sources */,
@@ -365,7 +385,9 @@
 				ED94B00C67356D08A5F62644 /* OpenHealthApp.swift in Sources */,
 				50CDE24E543A3946E3C0633B /* PermissionView.swift in Sources */,
 				A59081F7109B8A6B856A41C6 /* PreviewSupport.swift in Sources */,
+				CFC3FFA23404E6A39FAC64DA /* ServerClient.swift in Sources */,
 				E02492FCB17642A368EA1D61 /* Services.swift in Sources */,
+				9F2A45BFBA3ACB518DDEB981 /* SessionStore.swift in Sources */,
 				086C40D849536B165ED9C4DD /* StepIcons.swift in Sources */,
 				8AFD44B09F8DE285A3D2B40C /* SummaryView.swift in Sources */,
 				94BD443E9852D2F31716DB85 /* Theme.swift in Sources */,
@@ -385,6 +407,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0699938EFD1D07DFDCD638CF /* AppleSignInServiceTests.swift in Sources */,
 				7A579B3B23FDE3A09B61F299 /* OpenHealthTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -415,7 +438,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealthUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealthUITests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = OpenHealth;
@@ -455,10 +478,11 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = WJR6Y35F3F;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -498,7 +522,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealthUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealthUITests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = OpenHealth;
@@ -515,7 +539,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealthTests;
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealthTests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenHealth.app/OpenHealth";
@@ -526,8 +550,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenHealth/OpenHealth.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OpenHealth/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Open Health";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Open Health reads the Health data your widgets need to draw their charts. It never leaves your iPhone.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -538,7 +564,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealth;
+				OPENHEALTH_SERVER_URL = "https://server-production-440b52df.up.railway.app/";
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealth;
 				SDKROOT = iphoneos;
 				SWIFT_STRICT_CONCURRENCY = complete;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -555,7 +582,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealthTests;
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealthTests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenHealth.app/OpenHealth";
@@ -595,10 +622,11 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = WJR6Y35F3F;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -625,8 +653,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenHealth/OpenHealth.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = OpenHealth/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Open Health";
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Open Health reads the Health data your widgets need to draw their charts. It never leaves your iPhone.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -637,7 +667,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.openhealth.OpenHealth;
+				OPENHEALTH_SERVER_URL = "https://server-production-440b52df.up.railway.app/";
+				PRODUCT_BUNDLE_IDENTIFIER = health.openhealth.OpenHealth;
 				SDKROOT = iphoneos;
 				SWIFT_STRICT_CONCURRENCY = complete;
 				TARGETED_DEVICE_FAMILY = 1;

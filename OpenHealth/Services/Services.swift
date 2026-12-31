@@ -4,10 +4,12 @@ import Foundation
 
 /// Signs the person in and out of the Open Health server.
 ///
-/// Real version: wrap `ASAuthorizationAppleIDProvider` (via `SignInWithAppleButton`),
-/// send the identity token to the Open Health server, and keep the session in the Keychain.
+/// Real version: `AppleSignInService`, which shows the Apple ID sheet, sends the identity token
+/// to the Open Health server, and keeps the session in the Keychain.
 @MainActor
 protocol SignInService: AnyObject {
+    /// The account from the last launch, if it is still valid. Called once at launch.
+    func restoreSession() async -> Account?
     func signIn() async throws -> Account
     func signOut() async
     func deleteAccount() async throws

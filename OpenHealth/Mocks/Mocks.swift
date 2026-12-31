@@ -55,6 +55,8 @@ final class MockSignInService: SignInService {
         self.delay = delay
     }
 
+    func restoreSession() async -> Account? { nil }
+
     func signIn() async throws -> Account {
         try? await Task.sleep(for: delay)
         defer { hasSharedName = true }

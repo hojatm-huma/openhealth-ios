@@ -1,3 +1,4 @@
+import AuthenticationServices
 import SwiftUI
 
 /// Blue full-width button, height 50, radius 14.
@@ -66,31 +67,57 @@ struct AvatarView: View {
     }
 }
 
-/// Lookalike of Apple's sign-in button for mock mode.
-// TODO: Replace with `SignInWithAppleButton(.signIn)` from AuthenticationServices when real sign-in lands.
-// The real button starts a real Apple ID sign-in, so it can't be used with the mock service.
-struct MockSignInWithAppleButton: View {
+/// Apple's own "Sign in with Apple" button. Tapping it only calls `action`; the
+/// `SignInService` runs the Apple ID sheet, so the same button works with the mock service.
+struct AppleSignInButton: View {
     var isBusy = false
     let action: () -> Void
 
     var body: some View {
-        Button(action: action) {
-            HStack(spacing: 6) {
+        AppleIDButton(action: action)
+            .frame(maxWidth: .infinity)
+            .frame(height: Theme.Metrics.buttonHeight)
+            .overlay {
                 if isBusy {
-                    ProgressView().tint(.white)
-                } else {
-                    Image(systemName: "apple.logo")
+                    RoundedRectangle(cornerRadius: Theme.Metrics.buttonRadius, style: .continuous)
+                        .fill(.black)
+                        .overlay { ProgressView().tint(.white) }
+                        .accessibilityLabel("Signing in")
                 }
-                Text("Sign in with Apple")
             }
-            .font(Theme.Fonts.button)
-            .foregroundStyle(.white)
-            .frame(maxWidth: .infinity, minHeight: Theme.Metrics.buttonHeight)
-            .background(.black, in: RoundedRectangle(cornerRadius: Theme.Metrics.buttonRadius, style: .continuous))
-        }
-        .buttonStyle(.plain)
-        .disabled(isBusy)
+            .disabled(isBusy)
     }
+}
+
+private struct AppleIDButton: UIViewRepresentable {
+    let action: () -> Void
+
+    func makeUIView(context: Context) -> ASAuthorizationAppleIDButton {
+        let button = ASAuthorizationAppleIDButton(authorizationButtonType: .signIn, authorizationButtonStyle: .black)
+        button.cornerRadius = Theme.Metrics.buttonRadius
+        button.addTarget(context.coordinator, action: #selector(Coordinator.tapped), for: .touchUpInside)
+        return button
+    }
+
+    func updateUIView(_ button: ASAuthorizationAppleIDButton, context: Context) {
+        context.coordinator.action = action
+    }
+
+    func makeCoordinator() -> Coordinator { Coordinator(action: action) }
+
+    final class Coordinator: NSObject {
+        var action: () -> Void
+        init(action: @escaping () -> Void) { self.action = action }
+        @objc func tapped() { action() }
+    }
+}
+
+#Preview("Sign in with Apple") {
+    VStack(spacing: 12) {
+        AppleSignInButton {}
+        AppleSignInButton(isBusy: true) {}
+    }
+    .padding(24)
 }
 
 /// Gray "SAMPLE" tag on the permission screen's chart.

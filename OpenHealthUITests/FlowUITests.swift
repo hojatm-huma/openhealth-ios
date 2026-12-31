@@ -9,7 +9,7 @@ final class FlowUITests: XCTestCase {
     @MainActor
     func testFirstWidgetFromSignedOutToChart() {
         let app = XCUIApplication()
-        app.launchArguments += ["-AppleLocale", "en_US", "-AppleLanguages", "(en)"]
+        app.launchArguments += ["-AppleLocale", "en_US", "-AppleLanguages", "(en)", "-mockSignIn"]
         app.launch()
 
         app.buttons["Add Widget"].tap()
@@ -55,7 +55,7 @@ final class FlowUITests: XCTestCase {
     @MainActor
     func testCancelAddsNothing() {
         let app = XCUIApplication()
-        app.launchArguments += ["-debugSignedIn"]
+        app.launchArguments += ["-debugSignedIn", "-mockSignIn"]
         app.launch()
 
         app.buttons["Add Widget"].tap()

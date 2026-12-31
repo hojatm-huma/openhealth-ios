@@ -3,7 +3,12 @@ import SwiftUI
 @main
 struct OpenHealthApp: App {
     @State private var app: AppModel = {
-        let app = AppModel.mock()
+        #if DEBUG
+        // UI tests and screenshots pass `-mockSignIn` to skip the real Apple ID sheet.
+        let app = ProcessInfo.processInfo.arguments.contains("-mockSignIn") ? AppModel.mock() : AppModel.live()
+        #else
+        let app = AppModel.live()
+        #endif
         #if DEBUG
         DebugOptions.applyLaunchArguments(to: app)
         #endif
@@ -27,6 +32,7 @@ struct RootView: View {
     var body: some View {
         @Bindable var app = app
         SummaryView()
+            .task { await app.restoreSession() }
             .sheet(item: $app.sheet, onDismiss: dismissed) { sheet in
                 Group {
                     switch sheet {
