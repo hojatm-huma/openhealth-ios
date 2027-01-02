@@ -7,6 +7,7 @@ import SwiftUI
 struct DebugMenu: View {
     @Environment(AppModel.self) private var app
     @Environment(\.dismiss) private var dismiss
+    @State private var healthSyncResult: String?
 
     private var maker: MockWidgetMaker? { app.widgetMaker as? MockWidgetMaker }
 
@@ -27,6 +28,15 @@ struct DebugMenu: View {
                     Button("Start with the three S1 widgets") {
                         DebugOptions.addSampleWidgets(app)
                         dismiss()
+                    }
+                }
+                if let healthSync = app.healthSync {
+                    Section {
+                        Button("Sync Health data") {
+                            Task { healthSyncResult = await DebugOptions.syncHealth(healthSync) }
+                        }
+                    } footer: {
+                        if let healthSyncResult { Text(healthSyncResult) }
                     }
                 }
                 Section {
@@ -59,6 +69,22 @@ enum DebugOptions {
         (app.healthReader as? MockHealthStore)?.allowAll()
         app.widgets = WidgetItem.sampleSummary
         app.isEditing = false
+    }
+
+    static func syncHealth(_ healthSync: SyncEngine) async -> String {
+        do {
+            let report = try await healthSync.requestAccessAndSync()
+            let lines = report.outcomes.sorted { $0.key < $1.key }.map { identifier, outcome in
+                let name = identifier.replacingOccurrences(of: #"^HK\w+TypeIdentifier"#, with: "", options: .regularExpression)
+                return switch outcome {
+                case .synced(let added, let deleted, let skipped): "\(name): \(added) new, \(deleted) deleted, \(skipped) skipped"
+                case .failed(let error): "\(name): failed (\(error))"
+                }
+            }
+            return (lines + ["Routes linked: \(report.routesLinked)"]).joined(separator: "\n")
+        } catch {
+            return "Couldn't ask for Health access: \(error.localizedDescription)"
+        }
     }
 
     static func reset(_ app: AppModel) {
