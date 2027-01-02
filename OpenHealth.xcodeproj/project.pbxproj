@@ -17,21 +17,31 @@
 		331DA9BA6F644028D9A66F4C /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C16A8A06B992C9F7AAE4E34 /* Components.swift */; };
 		39772D04070A575C8954287B /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 806D982A50793E6B5CCBFE89 /* Models.swift */; };
 		3B448C3A12474E220FD3FF4A /* AccountSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C062DD9CAF40FACA0E8A7BD6 /* AccountSheet.swift */; };
+		4D3454CA1215C7F3D148C847 /* HealthSamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4EC52C5FFDADA23AD45AD52 /* HealthSamples.swift */; };
 		50CDE24E543A3946E3C0633B /* PermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F1F22AB03E05474A510E6CD /* PermissionView.swift */; };
 		52EC00C4614AF0C811CC9558 /* Charts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60E876D986495647E8633EA0 /* Charts.swift */; };
+		5F8D0EAFA62900400864EBE9 /* HealthDatabaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8EB1EA00649F754FA390E2A /* HealthDatabaseTests.swift */; };
+		60DC48DF10BFD286E082B8F5 /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A29CD8702392DC97F00BCC /* SyncEngine.swift */; };
 		74018967BB768EE8C6B75E14 /* Mocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFFD8BB3FFDBFC39E1FEDE5E /* Mocks.swift */; };
+		79499DA9E373144A16654A95 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 439880EBE34166CAAC8B605A /* GRDB */; };
 		7A400FCE0818941B19299D2E /* MockHealthPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE26C7FB0B3EA9327928209B /* MockHealthPrompt.swift */; };
 		7A579B3B23FDE3A09B61F299 /* OpenHealthTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */; };
+		83A97689DEC1E1EA1B84395B /* HealthTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F88D98D8253519010BB664DD /* HealthTypes.swift */; };
 		8AFD44B09F8DE285A3D2B40C /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281718636960AC5E16A4E6A1 /* SummaryView.swift */; };
 		94BD443E9852D2F31716DB85 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022B60B2CB94F8D8ED6D6427 /* Theme.swift */; };
 		9F2A45BFBA3ACB518DDEB981 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0423D721C01886C481ECA44D /* SessionStore.swift */; };
 		A59081F7109B8A6B856A41C6 /* PreviewSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E2BD893E461079035C17376 /* PreviewSupport.swift */; };
+		A6D301D62CE88D55674772FC /* HealthDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7912431B56BBA729B53157F /* HealthDatabase.swift */; };
 		C0D0EB1645E45F8677499105 /* AppleSignInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BFB08A7798B7F4CEF3E918 /* AppleSignInService.swift */; };
 		CFC3FFA23404E6A39FAC64DA /* ServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F21BD700D0FDE768B7F3AB /* ServerClient.swift */; };
 		D30276AE1682738C66A820FC /* FlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C1A7CF5A995F8A203816ED /* FlowUITests.swift */; };
 		E02492FCB17642A368EA1D61 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51340ED32D5B61DA417F44C6 /* Services.swift */; };
+		E545AF2B783985C8BDB7F58A /* FakeHealthSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F67B9960DC8B6D5ADC360FD /* FakeHealthSource.swift */; };
 		ED94B00C67356D08A5F62644 /* OpenHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6CF215ACAF0AE033B56CFB5 /* OpenHealthApp.swift */; };
+		EF1C939A4048D25F56654008 /* SyncEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9DC63F9332CB5045A539FF /* SyncEngineTests.swift */; };
+		F0F02B9C657F83D8FEAEECD0 /* HealthKitSampleSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = D773FCBE6D5980DF389C66EC /* HealthKitSampleSource.swift */; };
 		F512A657FF62E111D64F8D89 /* NewWidgetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE13A36661D4E2E63CEDDB4D /* NewWidgetSheet.swift */; };
+		F72F5BC4EC184334B78390A8 /* SampleWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F2CFA079F484296A47F8D54 /* SampleWriter.swift */; };
 		F908362F82269E78372DC105 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E539AC1940C1C7B1E77417 /* AppModel.swift */; };
 /* End PBXBuildFile section */
 
@@ -55,6 +65,7 @@
 /* Begin PBXFileReference section */
 		022B60B2CB94F8D8ED6D6427 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		0423D721C01886C481ECA44D /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		19A29CD8702392DC97F00BCC /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngine.swift; sourceTree = "<group>"; };
 		21E539AC1940C1C7B1E77417 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		281718636960AC5E16A4E6A1 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
 		37F21BD700D0FDE768B7F3AB /* ServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerClient.swift; sourceTree = "<group>"; };
@@ -62,7 +73,9 @@
 		4CD56A5F8B5D13EE1D1FDA3C /* OpenHealthTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenHealthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		51340ED32D5B61DA417F44C6 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
 		5C7947D5C7A1B178DBAF53D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5C9DC63F9332CB5045A539FF /* SyncEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngineTests.swift; sourceTree = "<group>"; };
 		5E2BD893E461079035C17376 /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
+		5F2CFA079F484296A47F8D54 /* SampleWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleWriter.swift; sourceTree = "<group>"; };
 		60E876D986495647E8633EA0 /* Charts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Charts.swift; sourceTree = "<group>"; };
 		6E6CACD02A180FA66623F0A2 /* AppleSignInServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInServiceTests.swift; sourceTree = "<group>"; };
 		7990D5224C09A5025BE86497 /* DebugMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugMenu.swift; sourceTree = "<group>"; };
@@ -73,18 +86,35 @@
 		8C16A8A06B992C9F7AAE4E34 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		8E4E721D66B06952656ED425 /* NewWidgetFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWidgetFlow.swift; sourceTree = "<group>"; };
 		9AFE36CB629ED4167E652713 /* OpenHealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenHealth.entitlements; sourceTree = "<group>"; };
+		9F67B9960DC8B6D5ADC360FD /* FakeHealthSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeHealthSource.swift; sourceTree = "<group>"; };
+		A8EB1EA00649F754FA390E2A /* HealthDatabaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDatabaseTests.swift; sourceTree = "<group>"; };
 		B0AC379D77726D9742004DBE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B0C1A7CF5A995F8A203816ED /* FlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowUITests.swift; sourceTree = "<group>"; };
 		B912338BD0A1B824A0BF785D /* WidgetCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetCardView.swift; sourceTree = "<group>"; };
 		C062DD9CAF40FACA0E8A7BD6 /* AccountSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSheet.swift; sourceTree = "<group>"; };
 		C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenHealthTests.swift; sourceTree = "<group>"; };
+		D4EC52C5FFDADA23AD45AD52 /* HealthSamples.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSamples.swift; sourceTree = "<group>"; };
 		D6CF215ACAF0AE033B56CFB5 /* OpenHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenHealthApp.swift; sourceTree = "<group>"; };
+		D773FCBE6D5980DF389C66EC /* HealthKitSampleSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSampleSource.swift; sourceTree = "<group>"; };
 		E5649F8DC855FC850ECCE4CF /* OpenHealthUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenHealthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E7BFB08A7798B7F4CEF3E918 /* AppleSignInService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInService.swift; sourceTree = "<group>"; };
 		EE13A36661D4E2E63CEDDB4D /* NewWidgetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewWidgetSheet.swift; sourceTree = "<group>"; };
 		EFFD8BB3FFDBFC39E1FEDE5E /* Mocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mocks.swift; sourceTree = "<group>"; };
+		F7912431B56BBA729B53157F /* HealthDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDatabase.swift; sourceTree = "<group>"; };
+		F88D98D8253519010BB664DD /* HealthTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthTypes.swift; sourceTree = "<group>"; };
 		FE26C7FB0B3EA9327928209B /* MockHealthPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHealthPrompt.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		28920E2A9A8376C9D7416F4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79499DA9E373144A16654A95 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		19419A567024EEC46D8E6FAD /* Cards */ = {
@@ -117,6 +147,7 @@
 			children = (
 				6E6CACD02A180FA66623F0A2 /* AppleSignInServiceTests.swift */,
 				C69738A155EF32A08A7FF0E9 /* OpenHealthTests.swift */,
+				6B8F5ADBB810A647C1C83EC4 /* HealthStore */,
 			);
 			path = OpenHealthTests;
 			sourceTree = "<group>";
@@ -137,6 +168,16 @@
 				B0AC379D77726D9742004DBE /* Assets.xcassets */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		6B8F5ADBB810A647C1C83EC4 /* HealthStore */ = {
+			isa = PBXGroup;
+			children = (
+				9F67B9960DC8B6D5ADC360FD /* FakeHealthSource.swift */,
+				A8EB1EA00649F754FA390E2A /* HealthDatabaseTests.swift */,
+				5C9DC63F9332CB5045A539FF /* SyncEngineTests.swift */,
+			);
+			path = HealthStore;
 			sourceTree = "<group>";
 		};
 		6CEAE5C57577D79B81215256 /* Products */ = {
@@ -178,6 +219,19 @@
 			path = Debug;
 			sourceTree = "<group>";
 		};
+		C1E51204982087F851A8D57D /* HealthStore */ = {
+			isa = PBXGroup;
+			children = (
+				F7912431B56BBA729B53157F /* HealthDatabase.swift */,
+				D773FCBE6D5980DF389C66EC /* HealthKitSampleSource.swift */,
+				D4EC52C5FFDADA23AD45AD52 /* HealthSamples.swift */,
+				F88D98D8253519010BB664DD /* HealthTypes.swift */,
+				5F2CFA079F484296A47F8D54 /* SampleWriter.swift */,
+				19A29CD8702392DC97F00BCC /* SyncEngine.swift */,
+			);
+			path = HealthStore;
+			sourceTree = "<group>";
+		};
 		C42282697D60DE4EDE4E4031 /* Theme */ = {
 			isa = PBXGroup;
 			children = (
@@ -196,6 +250,7 @@
 				19419A567024EEC46D8E6FAD /* Cards */,
 				D68F70430D4FEAA7D3BEBB4F /* Components */,
 				9112A3FF5B3D6850D8F9375A /* Debug */,
+				C1E51204982087F851A8D57D /* HealthStore */,
 				DFC6E6C591A20941DBA17DDB /* Mocks */,
 				FC721FEE9C098D26044D2028 /* Models */,
 				7F3571F0EE27C0E27C94B486 /* NewWidget */,
@@ -279,6 +334,7 @@
 			buildPhases = (
 				1CE4376CD98F309BB25BB5A6 /* Sources */,
 				77CD7E3238D3054A836F1177 /* Resources */,
+				28920E2A9A8376C9D7416F4F /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -286,6 +342,7 @@
 			);
 			name = OpenHealth;
 			packageProductDependencies = (
+				439880EBE34166CAAC8B605A /* GRDB */,
 			);
 			productName = OpenHealth;
 			productReference = 887D1651D6F32D2DC291F71D /* OpenHealth.app */;
@@ -342,6 +399,9 @@
 			);
 			mainGroup = 4B32CD38E66B3ED0D20D9709;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3D5C4175C8F741682942D543 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6CEAE5C57577D79B81215256 /* Products */;
 			projectDirPath = "";
@@ -377,6 +437,10 @@
 				331DA9BA6F644028D9A66F4C /* Components.swift in Sources */,
 				2223F3AA46CAC087FE9AE4B0 /* DebugMenu.swift in Sources */,
 				00710E753DF01FD8336D8FD4 /* DescribeView.swift in Sources */,
+				A6D301D62CE88D55674772FC /* HealthDatabase.swift in Sources */,
+				F0F02B9C657F83D8FEAEECD0 /* HealthKitSampleSource.swift in Sources */,
+				4D3454CA1215C7F3D148C847 /* HealthSamples.swift in Sources */,
+				83A97689DEC1E1EA1B84395B /* HealthTypes.swift in Sources */,
 				7A400FCE0818941B19299D2E /* MockHealthPrompt.swift in Sources */,
 				74018967BB768EE8C6B75E14 /* Mocks.swift in Sources */,
 				39772D04070A575C8954287B /* Models.swift in Sources */,
@@ -385,11 +449,13 @@
 				ED94B00C67356D08A5F62644 /* OpenHealthApp.swift in Sources */,
 				50CDE24E543A3946E3C0633B /* PermissionView.swift in Sources */,
 				A59081F7109B8A6B856A41C6 /* PreviewSupport.swift in Sources */,
+				F72F5BC4EC184334B78390A8 /* SampleWriter.swift in Sources */,
 				CFC3FFA23404E6A39FAC64DA /* ServerClient.swift in Sources */,
 				E02492FCB17642A368EA1D61 /* Services.swift in Sources */,
 				9F2A45BFBA3ACB518DDEB981 /* SessionStore.swift in Sources */,
 				086C40D849536B165ED9C4DD /* StepIcons.swift in Sources */,
 				8AFD44B09F8DE285A3D2B40C /* SummaryView.swift in Sources */,
+				60DC48DF10BFD286E082B8F5 /* SyncEngine.swift in Sources */,
 				94BD443E9852D2F31716DB85 /* Theme.swift in Sources */,
 				160DF50ED9FADAC43FF1A31C /* WidgetCardView.swift in Sources */,
 			);
@@ -408,7 +474,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				0699938EFD1D07DFDCD638CF /* AppleSignInServiceTests.swift in Sources */,
+				E545AF2B783985C8BDB7F58A /* FakeHealthSource.swift in Sources */,
+				5F8D0EAFA62900400864EBE9 /* HealthDatabaseTests.swift in Sources */,
 				7A579B3B23FDE3A09B61F299 /* OpenHealthTests.swift in Sources */,
+				EF1C939A4048D25F56654008 /* SyncEngineTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -715,6 +784,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3D5C4175C8F741682942D543 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		439880EBE34166CAAC8B605A /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3D5C4175C8F741682942D543 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 02492C0294AF09ABFEAE17C8 /* Project object */;
 }

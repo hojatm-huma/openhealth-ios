@@ -36,6 +36,7 @@ final class AppModel {
     let signInService: SignInService
     let widgetMaker: WidgetMaker
     let healthReader: HealthReader
+    let healthSync: SyncEngine?
 
     var isSignedIn: Bool { account != nil }
 
@@ -44,12 +45,14 @@ final class AppModel {
         signInService: SignInService,
         widgetMaker: WidgetMaker,
         healthReader: HealthReader,
+        healthSync: SyncEngine? = nil,
         account: Account? = nil
     ) {
         self.today = today
         self.signInService = signInService
         self.widgetMaker = widgetMaker
         self.healthReader = healthReader
+        self.healthSync = healthSync
         self.account = account
     }
 
@@ -74,8 +77,18 @@ final class AppModel {
             today: MockData.today,
             signInService: AppleSignInService(),
             widgetMaker: MockWidgetMaker(),
-            healthReader: MockHealthStore()
+            healthReader: MockHealthStore(),
+            healthSync: makeHealthSync()
         )
+    }
+
+    private static func makeHealthSync() -> SyncEngine? {
+        guard HealthKitSampleSource.isAvailable else { return nil }
+        return SyncEngine(openDatabase: { try HealthDatabase.open() }, source: HealthKitSampleSource())
+    }
+
+    func syncHealth() async {
+        _ = await healthSync?.sync()
     }
 
     // MARK: Sheets
